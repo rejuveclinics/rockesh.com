@@ -14,9 +14,14 @@ const NAV_LINKS = [
 export default function Navbar() {
   const pathname = usePathname();
   const [mobileOpen, setMobileOpen] = useState(false);
+  const isHome = pathname === "/";
 
   return (
-    <nav className="fixed top-0 left-0 right-0 z-50 bg-surface border-b border-primary/10">
+    <nav className={`fixed top-0 left-0 right-0 z-50 transition-colors duration-500 ${
+      isHome
+        ? "bg-surface/60 backdrop-blur-2xl border-b border-primary/[0.04]"
+        : "bg-surface border-b border-primary/10"
+    }`}>
       <div className="flex justify-between items-center w-full px-8 py-6 max-w-[1440px] mx-auto">
         <Link href="/" className="text-2xl font-bold tracking-tighter text-primary font-headline">
           ROCKESH
