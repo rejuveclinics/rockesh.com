@@ -3,6 +3,12 @@ import type { Config } from "tailwindcss";
 const config: Config = {
   content: ["./src/**/*.{ts,tsx}"],
   theme: {
+    borderRadius: {
+      DEFAULT: "0px",
+      lg: "0px",
+      xl: "0px",
+      full: "9999px",
+    },
     extend: {
       colors: {
         surface: {
@@ -76,12 +82,6 @@ const config: Config = {
       fontFamily: {
         headline: ["var(--font-newsreader)", "serif"],
         body: ["var(--font-inter)", "sans-serif"],
-      },
-      borderRadius: {
-        DEFAULT: "0px",
-        lg: "0px",
-        xl: "0px",
-        full: "9999px",
       },
     },
   },
