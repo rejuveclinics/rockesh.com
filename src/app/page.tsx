@@ -8,7 +8,7 @@ export default function HomePage() {
   return (
     <>
       {/* Hero Section */}
-      <section className="relative min-h-[921px] flex flex-col justify-end px-8 pb-20 overflow-hidden">
+      <section className="relative min-h-screen -mt-24 pt-24 flex flex-col justify-end px-8 pb-20 overflow-hidden">
         <div className="absolute inset-0 -z-10 bg-surface">
           <Image
             src="https://lh3.googleusercontent.com/aida-public/AB6AXuA4AZatqShsBu-_Yv5YzEOjYUYWWakBaAlSF5Wci1B6bz3JV7cfNbiI_J2FFMto9dDe5E-jzwmg_-9BwSQF4B-4V6uswroMpE_tSM-rHAxdOt1fD5yBxICtyMh7RPhD27CfGMZhv81Tdjg2hBiOkW7-sng_xTS1gUbajRQ_J0_OA7CXF4ucq5HSzcgM_-4SMMyRAn-2MPGC3HSgsW-Ds1hlLMK51Vhy1WrXcRSluQs9_dLs0ycHoDDe4RsukD-gRJTEN_GAH1wMTQ8"
